@@ -1,0 +1,5 @@
+# Sec. 285-710. - Terms of directors.
+
+The term of office of all members of the first board of directors of the housing development corporation affirmed by this article shall expire on June 30, 1971; provided, however, each public director who is a public official shall be deemed reelected for an additional term or terms of office so long as he continues to hold his public office, or until his resignation or replacement by the public official or body responsible for his selection. The managing director shall continue to serve in such capacity at the pleasure of the board of directors, or for such term as he shall be nominated for by the board of directors, or until his resignation or removal in accordance with the provisions of the bylaws of the housing development corporation. After the expiration of the terms of the first board of directors, sponsor directors and community directors shall be elected for such terms and in such manner as shall be designated by the bylaws of the housing development corporation, which terms may expire at different times but which shall not continue for more than three (3) years.
+
+(Code 1975, § 24-25)
