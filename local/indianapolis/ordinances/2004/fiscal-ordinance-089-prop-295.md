@@ -1,0 +1,77 @@
+# Indianapolis Fiscal Ordinance No. 89, 2004 (Proposal No. 295, 2004)
+
+**Digest:** reduces $300,000 in appropriations for the Marion County Recorder for ...
+
+FISCAL ORDINANCE RECORD 2004 PAGE 171
+CITY-COUNTY FISCAL ORDINANCE NO. 89, 2004
+Proposal No. 295, 2004
+
+A FISCAL ORDINANCE amending the City-County Annual Budget for 2004 (City-County Fiscal Ordinance
+No. 113, 2003, Section 1 (d) reducing Three Hundred Thousand Dollars ($300,000) in appropriations for the
+County Recorder from the County General Fund.
+
+BE IT ORDAINED BY THE CITY-COUNTY COUNCIL OF THE
+CITY OF INDIANAPOLIS AND OF MARION COUNTY, INDIANA:
+
+SECTION 1. To reduce expenditures the necessity for which has arisen since the adoption of the annual
+budget, Section 1(d) of the City-County Annual Bu dget for 2004 be, and is hereby, amended by the
+reductions hereinafter stated for purposes of the County Recorder from the County General Fund to
+reduce Character 01 (Personal Services).
+
+SECTION 2. The sum Three Hundred Thousand Dollars ($300,000) be, and the same is hereby, reduced
+for the purposes as shown in Section 3.
+
+SECTION 3. The said reduction is as follows:
+
+MARION COUNTY RECORDER COUNTY GENERAL FUND
+1.  Personnel Services 300,000
+     TOTAL DECREASE 300,000
+
+SECTION 4.  The projected December 31, 2004 fund balance for the County General Fund is as follows:
+
+Current cash balance 04-30-04 -5,584,759
+Estimated 2004 revenues (balance of 2004 budgeted revenues) 26,066,761
+Anticipated additional funds 3,124,762
+     Projected funds available 23,606,764
+
+2004 appropriations remaining including prior year carryover
+encumbrances 22,099,589
+Proposed reduction in appropriations      300,000
+     Total Requirements 21,799,589
+
+     Projected fund balance December 31, 2004 1,807,175
+
+SECTION 5. This ordinance shall be in full force and effect upon adoption and compliance with IC 36-3-4-14.
+
+The foregoing was passed by the City-County Council this 21st day of June, 2004, at 9:38 p.m.
+
+ATTEST:
+
+ _____________________________________
+ Rozelle Boyd
+ President, City-County Council
+____________________________________
+Jean Ann Milharcic
+Clerk, City-County Council
+
+F.O. No. 89, 2004
+
+FISCAL ORDINANCE RECORD 2004 PAGE 172
+
+STATE OF INDIANA, MARION COUNTY )
+ )  SS:
+CITY OF INDIANAPOLIS )
+
+I, Jean Ann Milharcic, Clerk of the City-C ounty Council, Indianapolis, Marion County, Indiana, do hereby
+certify the above and foregoing is a full, true, and complete copy of Proposal No. 295, 2004, a Proposal for
+FISCAL ORDINANCE, passed by the City-County Council on the 21st day of  June, 2004, by a vote of 29
+YEAS and 0 NAYS, and was retitled Fiscal Ordinance No. 89, 2004, and now remains on file and on record
+in my office.
+
+WITNESS my hand and the official seal of the City of Indianapolis, Indiana, this 24th day of June, 2004.
+
+ ___________________________________
+ Jean Ann Milharcic
+ Clerk, City-County Council
+
+(SEAL)
