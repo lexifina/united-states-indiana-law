@@ -1,0 +1,5 @@
+# Sec. 126-453. - Covenant with bondholders.
+
+The city-county council covenants with the purchasers of any bonds or notes issued pursuant to IC 18-4-17 (before its repeal on September 1, 1981), IC 36-10-9 or IC 36-10-9.1, that the taxes imposed by section 121-201, section 121-202, section 121-203 and section 121-204 and pledged to the payment of these bonds or notes shall not be repealed, amended or altered in any manner that would reduce or adversely affect the levy and collection of such taxes, or reduce the rates or amounts of such taxes, so long as the principal of, or interest on, any such bonds or notes is unpaid. For purposes of the foregoing, the principal of, or interest on, bonds or notes shall be considered paid if provision has been made for their payment in such a manner that the bonds or notes are not considered to be outstanding under the provisions of the resolution, ordinance or trust agreement pursuant to which the bonds or notes are issued.
+
+(Code 1975, § 2-504; G.O. 82, 1997, § 2; G.O. 83, 1997, § 2)
