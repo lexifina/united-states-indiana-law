@@ -1,0 +1,88 @@
+# Indianapolis Fiscal Ordinance No. 130, 2005 (Proposal No. 483, 2005)
+
+**Digest:** approves an increase of $30,000 in the 2005 Budget of the Marion ...
+
+FISCAL ORDINANCE RECORD 2005 PAGE 388
+CITY-COUNTY FISCAL ORDINANCE NO. 130, 2005
+Proposal No. 483, 2005
+
+A FISCAL ORDINANCE amending the City-County Annual Budget for 2005 (City-County Fiscal Ordinance
+No. 139, 2004) appropriating an additional Thirty Thousand Dollars ($30,000) in the Drug Lab Fund of the
+Marion County Superior Court and reducing the unappropriated and unencumbered balance in the Drug Lab
+Fund.
+
+BE IT ORDAINED BY THE CITY-COUNTY COUNCIL OF THE
+CITY OF INDIANAPOLIS AND OF MARION COUNTY, INDIANA:
+
+SECTION 1. To provide for expenditures the necess ity for which has arisen since the adoption of the
+annual budget, Section 1 (f) of the City-County An nual Budget for 2005 be, and is hereby, amended by
+the increases and reductions hereinafter stated for purposes of the Marion Superior Court to provide
+funds  to pay  expenses related to the operation of the drug lab.
+
+SECTION 2. The sum of an additional Thirty Thous and Dollars ($30,000) be, and the same is hereby,
+appropriated the purposes as shown in Section 3 by  reducing the unappropriated balances as shown in
+Section 4.
+
+SECTION 3. The following additional appropriation is hereby approved:
+
+MARION SUPERIOR COURT  DRUG LAB FUND
+1. Personal Services   10,000
+1. Personal Services - Fringes    1,500
+3.  Other Service and Charges 18,500
+     TOTAL INCREASE 30,000
+
+SECTION 4. The said additional appropriation is funded by the following reductions:
+
+ DRUG LAB FUND
+Unappropriated and Unencumbered
+Drug Lab Fund 30,000
+    TOTAL REDUCTION 30,000
+
+SECTION 5. The projected December 31, 2005, fund balance for the Drug Testing Laboratory Fund is as
+follows:
+
+Current cash balance 7/31/05 214,520
+Anticipated additional revenue through December 31, 2005 201,177
+     Projected funds available 415,697
+
+Remaining appropriations and encumbrances 157,349
+Proposed additional appropriation 30,000
+      Funds required 187,349
+
+     Projected fund balance December 31, 2005 228,348
+
+SECTION 6. This ordinance shall be in full force and effect upon adoption and compliance with IC
+36-3-4-14.
+
+The foregoing was passed by the City-County Council this 10th day of October, 2005, at 9:03 p.m.
+
+ATTEST:
+
+ _____________________________________
+ Steve Talley
+ President, City-County Council
+____________________________________
+Jean Ann Milharcic
+Clerk, City-County Council
+
+F.O. No. 130, 2005
+
+FISCAL ORDINANCE RECORD 2005 PAGE 389
+
+STATE OF INDIANA, MARION COUNTY )
+ )  SS:
+CITY OF INDIANAPOLIS )
+
+I, Jean Ann Milharcic, Clerk of the City-C ounty Council, Indianapolis, Marion County, Indiana, do hereby
+certify the above and foregoing is a full, true, and complete copy of Proposal No. 483, 2005, a Proposal for
+FISCAL ORDINANCE, passed by the City-County Council on the 10th day of October, 2005, by a vote of 28
+YEAS and 0 NAYS, and was retitled Fiscal Ordinance No. 130, 2005, and now remains on file and on
+record in my office.
+
+WITNESS my hand and the official seal of the City of Indianapolis, Indiana, this 11th day of October, 2005.
+
+ ___________________________________
+ Jean Ann Milharcic
+ Clerk, City-County Council
+
+(SEAL)
