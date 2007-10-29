@@ -1,0 +1,83 @@
+# Indianapolis General Ordinance No. 56, 2007 (Proposal No. 443, 2007)
+
+**Digest:** authorizes intersection controls for the Deer Run Subdivision, ...
+
+CITY COUNTY COUNCIL PROPOSAL NO. 443, 2007
+CITY OF INDIANAPOLIS-MARION COUNTY, INDIANA
+
+INTRODUCED:  10/08/2007
+
+REFERRED TO:  Public Works Committee
+
+SPONSOR: Councillors Brown and Conley
+
+DIGEST:  authorizes intersection controls for the Deer Run Subdivision, Sections 1 and 2 (District 18)
+
+SOURCE:
+Initiated by: Department of Public Works
+Drafted by: Ann Seiler, Office Assistant/Engineering Division
+
+LEGAL REQUIREMENTS FOR ADOPTION: PROPOSED EFFECTIVE DATE:
+Subject to approval or veto by Mayor Adoption and approvals
+
+GENERAL COUNSEL APPROVAL:  _________________________________ Date:  October 5, 2007
+
+CITY-COUNTY GENERAL ORDINANCE NO. , 2007
+
+A GENERAL ORDINANCE amending the “Revised Code of the Consolidated City and County,” Sec. 441-
+416, Schedule of intersection controls.
+
+BE IT ORDAINED BY THE CITY-COUNTY COUNCIL OF THE
+CITY OF INDIANAPOLIS AND OF MARION COUNTY, INDIANA:
+
+SECTION 1. The “Revised Code of the Consolidated City and County,” specifically, Sec. 441-416, Schedule
+of intersection controls, be and the same is hereby amended by the addition of the following, to wit:
+
+BASE MAP INTERSECTION  PREFERENTIAL  TYPE OF CONTROL
+21 Hornickel Cir Hornickel Dr Stop
+ Hornickel Dr
+
+21 Hornickel Ct Hornickel Dr Stop
+ Hornickel Dr
+
+21 Hornickel Dr Hornickel Dr Stop
+ Planewood Dr
+
+21 Hornickel Dr Hornickel Dr Stop
+ Water Birch Dr
+
+21 Hornickel Dr 38 th St Stop
+ 38 th St
+
+21 Planewood Cir Planewood Dr Stop
+ Planewood Dr
+
+21 Planewood Ct Planewood Dr Stop
+ Planewood Dr
+
+SECTION 2. This ordinance shall be in full force and effect upon adoption and compliance with IC 36-3-4-14
+
+Proposal No. 443, 2007
+
+The foregoing was passed by the City-County Co uncil this _____ day of __________, 2007, at _____
+p.m.
+
+ATTEST:
+
+ _____________________________________
+ Monroe Gray
+ President, City-County Council
+____________________________________
+Jean Ann Milharcic
+Clerk, City-County Council
+
+Presented by me to the Mayor this _____ day of ____________, 2007, at 10:00 a.m.
+
+ _____________________________________
+ Jean Ann Milharcic
+ Clerk, City-County Council
+
+Approved and signed by me this _____ day of ____________, 2007.
+
+ ____________________________________
+ Bart Peterson, Mayor
