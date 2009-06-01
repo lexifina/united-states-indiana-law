@@ -1,0 +1,7 @@
+# Sec. 116-101. - Marion County professional sports development area.
+
+Pursuant to the provisions of IC 36-7-31 for purposes of financing the Capital Improvements Board of Marion County, the Marion County Professional Sports Development Area is approved as determined and confirmed by the Metropolitan Development Commission of Marion County acting as the Redevelopment Commission of Indianapolis as set forth in the Declaratory Resolution No. 09-R-009 and confirmed by the Confirmatory Resolution No. 09-R-010, as described therein, to wit:
+
+The “prior tax area” as defined by the metropolitan development commission, acting as the Redevelopment Commission of Marion County, on June 4, 1997, in its duly adopted Resolution No. 97-D-052 (the “Original Resolution”), thereby declaring an area in Marion County, Indiana (the “County”), designated as the “Marion County Professional Sports Development Area” and approving the “Marion County Professional Sports Development Area Plan,” among other things, as was amended and supplemented on August 17, 2005, by the commission’s duly adopted Resolution No. 05-B-018 (the “First Supplemental Resolution”) and an area in Indianapolis, Indiana, bounded on the east by Illinois Street, on the south by Maryland Street, and on the west and north by Washington Street, as those streets were located on June 1, 2009 (the “2009 Tax Area Addition”).
+
+(G.O. 83, 2009, § 1)
