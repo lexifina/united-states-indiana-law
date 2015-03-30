@@ -1,0 +1,103 @@
+# Indianapolis Fiscal Ordinance No. 13, 2015 (Proposal No. 84, 2015)
+
+**Digest:** approves an additional appropriation of $550,000 in the 2015 Budget of ...
+
+CITY COUNTY COUNCIL PROPOSAL NO. 84, 2015
+CITY OF INDIANAPOLIS-MARION COUNTY, INDIANA
+
+INTRODUCED:  03/02/2015
+
+REFERRED TO:  Public Works Committee
+
+SPONSOR: Councillor Adamson
+
+DIGEST:  approves an additional appropriation of $550,000 in the 2015 Budget of the Department of
+Public Works (Federal Grant Funds) to cover program  costs for Air Quality education and temporary
+projects and programs to explore possibilities for the Monument Circle reconstruction project, funded by
+unspent Knozone Grant dollars and a National Endowm ent for the Arts "Our Town" grant
+
+SOURCE:
+Initiated by: Department of Public Works
+Drafted by: Office of Finance and Management
+
+LEGAL REQUIREMENTS FOR ADOPTION: PROPOSED EFFECTIVE  DATE:
+Published Notice of Public Hearing Adoption and approvals
+Subject to approval or veto by Mayor
+
+GENERAL COUNSEL APPROVAL:  ________________________ _________ Date:  February 26, 2015
+
+CITY-COUNTY FISCAL ORDINANCE NO.       , 2015
+
+A FISCAL ORDINANCE amending the City-County Annual Budget for 2015 (City-County Fiscal Ordinance
+No. 258, 2014) appropriating an additional Five Hundred Fifty Thousand dollars ($550,000) for purposes of
+the Department of Public Works.
+
+BE IT ORDAINED BY THE CITY-COUNTY COUNCIL OF THE
+CITY OF INDIANAPOLIS AND OF MARION COUNTY, INDIANA:
+
+SECTION 1. To provide for expenditures, the necessi ty for which has arisen since the adoption, the
+City-County Annual Budget for 2015 is hereby amende d to reflect additional appropriations hereinafter
+stated for purposes of the Department of Public Works.
+
+SECTION 2. Appropriates $350,000 of unspent Knozone  Grant funds to cover the costs of programs that
+will educate the public on Air Quality.
+
+The following additional appropriation is hereby approved:
+
+FUND  CHAR 1  CHAR 2  CHAR 3  CHAR  4 CHAR 5  TOTAL
+Knozone–Dept. of
+Transportation  DPW
+(25561)
+0 0 350,000  0 0 350,000
+
+SECTION 3. Appropriates $200,000 from the National Endowment for the Arts Grant fund to cover the
+costs of temporary projects and programs to explore  possibilities for the Monument Circle reconstructi on
+project.
+
+The following additional appropriation is hereby approved:
+
+FUND  CHAR 1  CHAR 2  CHAR 3  CHAR 4  CHAR 5  TOTAL
+NEA – Other Federal
+Grants DPW (25569)
+0 0 200,000  0 0 200,000
+
+Proposal No. 84, 2015
+
+SECTION 4.  Upon approval of this, and other pendin g approvals, the projected 2014 year-end and 2015
+year-end fund balances for the grant funds listed below are as follows:
+
+Fund  Projected 2014 year -end balance  Projected 2015 year -end balance
+Dept. of Transportation DPW 0 0
+Other Federal Grants DPW 0 0
+
+SECTION 5.    Except to the extent of matching fund s, if any, approved in this ordinance, the council does
+not intend to use the revenues from any local tax r egardless of source to supplement or extend the
+appropriation for the agencies or projects authoriz ed by this ordinance.  The supervisor of the agency  or
+project, or both, and the controller are directed t o notify in writing the city-county council immediately upon
+receipt of any information that the agency or project is, or may be, reduced or eliminated.
+
+SECTION 6. This ordinance shall be in full force an d effect upon adoption and compliance with IC
+36-3-4-14.
+
+The foregoing was passed by the City-County Council  this _____ day of __________, 2015, at _____
+p.m.
+
+ATTEST:
+
+ _____________________________________
+ Maggie A. Lewis
+ President, City-County Council
+____________________________________
+NaTrina DeBow
+Clerk, City-County Council
+
+Presented by me to the Mayor this _____ day of ____ ________, 2015, at 10:00 a.m.
+
+ _____________________________________
+ NaTrina DeBow
+ Clerk, City-County Council
+
+Approved and signed by me this _____ day of _______ _____, 2015.
+
+ ____________________________________
+ Gregory A. Ballard, Mayor
