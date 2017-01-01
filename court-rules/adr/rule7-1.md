@@ -1,0 +1,5 @@
+## Rule 7.1. Accountability And Discipline
+
+Effective January 1, 2017
+
+A person who serves with leave of court or registers with the Commission pursuant to ADR Rule 2.3 consents to the jurisdiction of the Indiana Supreme Court Disciplinary Commission in the enforcement of these standards. The Disciplinary Commission, any court or the Continuing Legal Education Commission may recommend to the Indiana Supreme Court that a registered mediator be removed from its registry as a sanction for violation of these rules, or for other good cause shown, including but not limited to any current or past suspension or revocation of a professional license by the respective licensing agency; any relinquishment of a professional license while a disciplinary action is pending; any current or past disbarment; any conviction of, plea of nolo contendere to, or any diversion or deferred prosecution to any state or federal criminal charges (felonies, misdemeanors, and/or infractions), juvenile charges, or violation of military law (unless the conviction, nolo plea, diversion, or deferred prosecution has been expunged pursuant to law).
