@@ -1,0 +1,3 @@
+# Sec. 801-426. - Suspended licenses.
+
+Following a license administrator’s hearing, if the license administrator issues a ruling imposing or continuing a suspension of a license, the suspension shall be for a specified minimum period of time, during which it shall be unlawful for the licensed activity to be conducted. Following the suspension period, the license may not be reinstated except upon written application for reinstatement by the licensee, and upon the license administrator finding that the licensee is in compliance with all requirements for the license. A request for reinstatement shall be processed on the same terms and conditions as an original application for a new license.
