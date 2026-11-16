@@ -1,0 +1,5 @@
+# Sec. 645-603. - Duty of abutting owners to connect with subsurface utilities.
+
+It shall be the duty of owners of property abutting on a street or public place, which is to be permanently improved, repaired or altered, to provide for, install and make private connections for the use of their premises with an existing or for a later sewer or drain laid in the street, with all water, gas and other like types of public utility services, and make all necessary repairs, extensions, relocations, changes or replacements thereof, and of any accessories thereto. Such owners shall bring the utilities from the places of connection in the street or public place to points within the curb or roadway line and up to the property line of the street or public place, in such manner and time as the division of construction and business services shall designate, order and require, as in instances of such improvements by the city itself.
+
+(Code 1975, § 28-278; G.O. 15, 2001, § 117; G.O. 3, 2002, § 38; G.O. 63, 2009, § 79; G.O. 41, 2016, § 2)
