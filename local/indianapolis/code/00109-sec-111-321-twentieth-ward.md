@@ -1,0 +1,7 @@
+# Sec. 111-321. - Twentieth ward.
+
+The twentieth ward of the city shall be described as follows:
+
+Beginning at the intersection of the centerlines of Northwestern Avenue and Thirty-eighth Street; thence north northwest along the centerline of Northwestern Avenue to the north property line of Woodstock Drive; thence northeasterly on and along the north property line of Woodstock Drive to the intersection of the north property line of Forty-second Street and the east property line of Shooters Hill, Inc.; thence north along the east property line of Shooters Hill, Inc., to the south bank of the Indianapolis Water Company Canal; thence northeasterly along the south bank of said canal to the centerline of Boulevard Place as produced north; thence south along said production and continuing south along the centerline of Boulevard Place to the centerline of Fifty-fourth Street; thence east on and along the centerline of Fifty-fourth Street to the centerline of Central Avenue; thence south on and along the centerline of Central Avenue to the centerline of Forty-sixth Street; thence east along the centerline of Forty-sixth Street to the centerline of College Avenue; thence south along the centerline of College Avenue to the centerline of Thirty-eighth Street; thence west along the centerline of Thirty-eighth Street to the centerline of Northwestern Avenue, the point or place of beginning.
+
+(Code 1975, § 11-36)
