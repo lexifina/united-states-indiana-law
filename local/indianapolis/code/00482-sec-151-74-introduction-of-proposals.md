@@ -1,0 +1,7 @@
+# Sec. 151-74. - Introduction of proposals.
+
+Proposals shall be introduced and presented to the city-county council only in the following manner: Under the proper item of business, the clerk shall read the proposal, stating only the number, reciting the title and stating the name of the person initiating the proposal. After each proposal is introduced, the president shall state the committee to which the proposal is referred or, if the proposal has been previously referred to a committee, the committee to which the referral was made. If, by law, a public hearing before the entire council is required, the public hearing shall be at the next regular meeting unless the president shall state another date for the public hearing.
+
+If the proposal is to change the zone maps incorporated by reference into the zoning ordinance under IC 36-7-4-608, and the metropolitan development commission has certified the proposal to the clerk under IC 36-7-4-605(c), the councilor in whose district the parcel of real property under consideration is located, may move that the proposal be set for public hearing before the entire city-county council. If no such motion is made, or if the motion is not adopted by a majority vote of the council, then the decision of the metropolitan development commission shall be deemed affirmed.
+
+(G.O. 68, 1988, § 6; G.O. 144, 1993, § 1; G.O. 36, 2014, § 1; G.O. 98, 2015, § 2; G.O. 55, 2023, § 1)
