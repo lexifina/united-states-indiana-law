@@ -1,0 +1,5 @@
+# Sec. 151-23. - Composition and functions of the committee on rules and public policy.
+
+The committee on rules and public policy shall consist of at least eight (8) members, including the president, the majority leader and the minority leader of the city-county council. The chairperson of the committee shall be appointed by the president. The committee shall consider and recommend proposed changes in the rules of the council and may function in the manner of a standing committee upon any matter referred to it by the president or on motion of a council. The committee shall also be responsible for recommendations upon the employment of the staff of the council and supervising its performance. The committee on rules and public policy shall be charged with the responsibility to review the policies and procedures for awarding and monitoring consultant contracts by agencies whose budgets are reviewed and approved by the council.
+
+(G.O. 68, 1988, § 6; G.O. 144, 1993, § 1; G.O. 3, 2000, § 1; G.O. 12, 2020, § 1)
