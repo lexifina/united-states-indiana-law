@@ -1,0 +1,9 @@
+# Sec. 986-305. - Designated parade route.
+
+(a) Except where the applicant for a parade permit demonstrates to the satisfaction of the license administrator, upon consultation with the Indianapolis metropolitan police department and the department of public works, that there are factors requiring an exception, all parades shall confine themselves to and follow this designated route: South on Pennsylvania Street from Saint Clair Street to Ohio Street; west on Ohio Street from Pennsylvania Street to Meridian Street; and north on Meridian Street from Ohio Street to Saint Clair Street. For the purposes of varying from the established parade route, special consideration shall be given to parades occurring within a neighborhood for the benefit of that neighborhood.
+
+(b) Except where the license administrator, upon consultation with the Indianapolis metropolitan police department and the department of public works, determines that special circumstances make it unnecessary, traffic shall be excluded (during the time reserved for a parade) from the streets and alleys located within the area encompassed by Illinois Street on the west, Market Street and Monument Circle on the south, Delaware Street on the east, and Twelfth Street on the north. Provided, that traffic shall not be excluded from Illinois Street, Market Street, Monument Circle, Delaware Street, Twelfth Street, Eleventh Street or Interstate 65.
+
+(c) Other provisions of this article notwithstanding, the license administrator, upon consultation with the department of public safety and the department of public works, may issue a permit and designate a parade route that includes Monument Circle for parades that have the ability to offer and deliver a split television feed for international distribution.
+
+(G.O. 33, 2011, § 8; G.O. 33, 2016, § 3)
