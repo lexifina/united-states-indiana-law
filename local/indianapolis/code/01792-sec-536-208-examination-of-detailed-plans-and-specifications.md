@@ -1,0 +1,5 @@
+# Sec. 536-208. - Examination of detailed plans and specifications.
+
+The purpose of any examination of detailed plans and specifications and plot plans shall be to determine consistency with building standards and procedures. Design characteristics not affecting consistency with building standards and procedures shall not be considered in any examination of detailed plans and specifications and plot plans. Issuance of a building permit relative to plans that do not comply with building standards and procedures shall not relieve the person, partnership or corporation who applied for or obtained the building permit of the responsibility of complying with all building standards and procedures. The division of construction and business services shall file-mark all acceptable plans “plans received and application approved” and then return one (1) copy of the detailed plans and specifications and one (1) copy of the plot plan to the applicant.
+
+(G.O. 160, 1994, § 1; G.O. 1, 2002, § 1; G.O. 63, 2009, § 25; G.O. 41, 2016, § 2)
