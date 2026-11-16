@@ -1,0 +1,13 @@
+# Sec. 531-731. - Disposition of owner-surrendered animals and impounded animals not claimed by owner; adoption.
+
+(a) An animal surrendered by its owner to the animal care services agency and not adopted, or rescued by a humane or breed rescue organization, may be kept or otherwise humanely disposed of, in the reasonable exercise of discretion of the enforcement authority, but consistent with such provisions as the animal care services board shall make regarding the capture, surrender, impoundment, adoption, sale and destruction of animals. No healthy, behaviorally sound, adoptable owner-surrendered animal shall be humanely disposed of, while there is sufficient room in the kennel to reasonably house such animal at the animal care services shelter.
+
+(b) An animal impounded under this article and that is not claimed by its owner shall be confined by the enforcement authority in a humane manner for a period after capture of not less than four (4) days. Because the shelter operates twenty-four (24) hours a day, the four-day hold period applies to each day the animal is in the shelter’s care, regardless of weekends or holidays. An animal not claimed within the impoundment period may be kept, adopted, rescued by a humane or breed rescue organization, a member of the public, or otherwise humanely disposed of, in the reasonable exercise of discretion of the enforcement authority. Even after the expiration of the impoundment period, no animal shall be humanely disposed of, while there is sufficient room in the kennel to reasonably house such animal at the animal care services shelter.
+
+(c) A free-roaming cat that is not spayed or neutered and is eligible for the community cat program is exempt from the mandatory four-day impoundment period and may be immediately processed through the community cat program.
+
+(d) A person wishing to adopt an animal from the animal care services shelter shall pay to the city an adoption fee of sixty dollars ($60.00). The foregoing notwithstanding, animal care services agency may, upon the approval of the animal care services board, set lower fees for adoption for special events, specific circumstances, and limited periods of time which shall be designated in advance and clearly defined.
+
+(e) A dog or cat that has been impounded under this article or is otherwise available for adoption, must be spayed or neutered, and microchipped, prior to being released to any person who wishes to adopt the animal.
+
+(G.O. 169, 1999, § 5; G.O. 15, 2000, § 2; G.O. 97, 2004, § 7; Ord. No. 47, 2015, § 2; G.O. 17, 2016, § 1; G.O. 41, 2016, § 2; G.O. 37, 2024, § 1)
