@@ -1,0 +1,5 @@
+# Sec. 536-210. - Permit and file-marked plans to be available.
+
+Any person, partnership or corporation to which a building permit has been issued shall prominently display such permit or a document bearing the permit number provided by the division of construction and business services that evidences permit issuance at the job site during construction. If required to submit detailed plans and specifications in order to obtain a building permit such person, partnership or corporation shall have available for inspection at all times a copy of the detailed plans and specifications bearing the file mark of the division or private provider responsible for plan review in accordance with IC 36-7-2.5. Any change in such detailed plans and specifications, except for minor deviations that neither diminish structural quality nor would cause noncompliance with applicable building standards and procedures, shall be filed with and approved by the division prior to the time construction involving the change occurs.
+
+(G.O. 160, 1994, § 1; G.O. 1, 2002, § 1; G.O. 63, 2009, § 25; G.O. 41, 2016, § 2; G.O. 40, 2025, § 5)
