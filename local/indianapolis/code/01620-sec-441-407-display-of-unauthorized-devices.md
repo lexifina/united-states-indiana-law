@@ -1,0 +1,5 @@
+# Sec. 441-407. - Display of unauthorized devices.
+
+No person shall place, maintain or display upon or in view of any road any unauthorized sign, signal, marking or device which is not authorized by the board of public works, or which purports to be an imitation of or resembles any traffic-control device or which attempts to direct the movement of traffic, which interferes with sight distance or hides from view or interferes with the effectiveness of any traffic-control device. No person shall place or maintain nor shall any public authority permit upon the road any traffic-control device bearing thereon any commercial advertising. Nothing herein shall be held to authorize the display or use of any sign or device prohibited by any other law or ordinance. Nothing herein shall prohibit the erection upon private property adjacent to roads signs giving useful directional information of a type that cannot be mistaken for official traffic-control devices.
+
+(Code 1975, § 29-97; G.O. 15, 2001, § 35)
