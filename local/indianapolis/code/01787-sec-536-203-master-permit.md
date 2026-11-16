@@ -1,0 +1,5 @@
+# Sec. 536-203. - Master permit.
+
+A person, partnership or corporation listed as a contractor under section 875-106 may elect to obtain a master permit for all construction occurring at a structure. (However, the division of construction and business services is not obligated to start issuing master permits until computer equipment and programs needed to make issuance of such permits practicable and effective have been secured.) The master permit shall identify all construction to occur at the structure and shall be the sole permit needed to accomplish all work identified on the permit at the structure. The person, partnership or corporation obtaining the master permit shall be responsible for all construction occurring at the structure, including code compliance for all construction for which Articles II, III or IV of Chapter 875 of this Revised Code require licensure or IC 25-28.5-1 requires a state license.
+
+(G.O. 160, 1994, § 1; G.O. 1, 2002, § 1; G.O. 9, 2009, § 23; G.O. 41, 2016, § 2)
