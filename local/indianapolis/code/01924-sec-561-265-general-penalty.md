@@ -1,0 +1,5 @@
+# Sec. 561-265. - General penalty.
+
+Failure to comply with the substantive or procedural provisions of this chapter, any minimum standard set forth in this chapter, any regulation promulgated by the board of public works pursuant to this chapter, or any other drainage requirement as defined in section 561-107 shall be unlawful and a violation of this Code subject to the enforcement procedures and penalties provided in section 103-3 of the Code. Each day that a violation continues shall constitute a separate violation. If a drainage facility is located on common property, does not have a single owner or is intended to benefit more than one (1) property, then all property owners whose drainage flows to the drainage facility are responsible for such violations. This penalty shall in no way limit the operation of special penalties for specific provisions of this chapter, nor shall such special penalties in any way limit the operation of this general penalty.
+
+(Code 1975, § 10%-74; G.O. 15, 2001, § 58; G.O. 16, 2022, § 25)
