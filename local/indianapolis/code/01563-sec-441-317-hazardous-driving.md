@@ -1,0 +1,7 @@
+# Sec. 441-317. - Hazardous driving.
+
+(a) No driver of any motor vehicle shall drive or operate such vehicle in playing or engaging in the game, operation or maneuver commonly known as “boxcar” in concert with any other driver or drivers so as to surround or flank any other vehicle on two (2) or more sides, or willfully drive or back his motor vehicle onto or against any other vehicle, when both or all such vehicles have stopped, or stop suddenly and without excuse therefor in front of any other vehicle, thereby causing it to swerve or stop abruptly to avoid a collision, or actually causing a collision.
+
+(b) No driver of any motor vehicle in concert with, or pursuant to an express or tacit agreement with, the driver of any other motor vehicle shall drive or operate his vehicle abreast of or in a lane parallel to any other motor vehicle, while proceeding in the same direction, for the purpose of annoying, alarming or interfering with or forcing off of all or part of the roadway any other driver or drivers proceeding in the opposite direction upon any street or highway, or except as the exigencies of traffic may unavoidably require; provided, however, the prohibitions of this subsection shall not apply to motor vehicles of any armed forces of the United States, or of the National Guard, or to vehicles in any authorized procession, or to traffic police officers, any of which so proceed two (2) or more abreast in the regular course of their respective activities or missions.
+
+(Code 1975, § 29-122)
