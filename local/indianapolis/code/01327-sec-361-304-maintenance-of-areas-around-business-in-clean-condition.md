@@ -1,0 +1,7 @@
+# Sec. 361-304. - Maintenance of areas around business in clean condition.
+
+(a) The owner or person in control of any public place including, but not limited to, restaurants, shopping centers, fast-food outlets, stores, hotels, motels, industrial establishments, office buildings, apartment buildings, housing projects, gas stations and hospitals and clinics shall at all times keep the premises clean of all litter and shall take measures, including daily cleanup of the premises, to prevent litter from being carried by the elements to adjoining premises or adjacent public places. It shall be a violation of this section to abandon, neglect or disregard the condition or appearance of such premises so as to permit the accumulation of litter thereon.
+
+(b) The owner or operator of any public establishment which provides off-street customer parking and dispenses food or beverages intended for human consumption outside the establishment or off its premises, and if the establishment offers customer food or beverage drive-up window service, shall maintain litter receptacles in the off-street parking area as required by this subsection. To keep the establishment, neighborhood and community environment cleaner and more sanitary, a minimum of one (1) receptacle shall be provided for nine (9) or fewer parking spaces and one (1) additional receptacle for each additional nine (9) parking spaces.
+
+(Code 1975, § 17½-30; G.O. 46, 2019, § 2)
