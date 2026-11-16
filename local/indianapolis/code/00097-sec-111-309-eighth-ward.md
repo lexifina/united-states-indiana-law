@@ -1,0 +1,7 @@
+# Sec. 111-309. - Eighth ward.
+
+The eighth ward of the city shall be described as follows:
+
+Beginning at the intersection of the centerlines of Sixteenth Street and Capitol Avenue; thence east along the centerline of Sixteenth Street to the centerline of Alabama Street; thence south along the centerline of Alabama Street to the centerline of Fifteenth Street; thence east along the centerline of Fifteenth Street to the centerline of Central Avenue; thence south along the centerline of Central Avenue to the centerline of Fifteenth Street; thence east along the centerline of Fifteenth Street to the centerline of Cornell Avenue; thence south along the centerline of Cornell Avenue to the southeast property line of Massachusetts Avenue; thence northeast along the southeast property line of Massachusetts Avenue to the centerline of the New York, Chicago and St. Louis Railroad, sometimes known as the Nickel Plate Road; thence south along the centerline of said New York, Chicago and St. Louis Railroad, or Nickel Plate Road, to the centerline of St. Clair Street; thence west along the centerline of St. Clair Street to the centerline of Pennsylvania Street; thence north along the centerline of Pennsylvania Street to the centerline of Ninth Street; thence west along the centerline of Ninth Street to the centerline of Capitol Avenue; thence north along the centerline of Capitol Avenue to the centerline of Sixteenth Street, the point or place of beginning.
+
+(Code 1975, § 11-24)
