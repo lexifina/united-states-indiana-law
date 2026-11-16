@@ -1,0 +1,9 @@
+# Sec. 631-119. - Municipal golf courses.
+
+(a) Municipal golf courses and clubhouses may be established and operated by the board of parks and recreation in parks or other locations in the city. During the golf season fixed therefor, they shall be open to the public from 5:00 a.m. until such time in the evening as may be designated by the board of parks and recreation; however, the board may regulate the hours or direct the closing of any golf course or clubhouse at any time. Except during the hours specified, no person other than employees of the department of parks and recreation shall be permitted to remain in any golf clubhouse or on any golf course. The board may designate the size and limits of any golf course, and shall fix and collect reasonable fees for the use thereof. No person shall play golf upon any golf links operated by the department, except upon payment of the fees stipulated by it and in compliance with its rules and regulations thereon, as may be adopted by it at any time.
+
+(b) All persons within the limits of any golf course must at all times abide by the rules and regulations of the golf course, which shall be posted in the clubhouse or upon the course, and by the orders of the custodian of such course, and shall not violate any laws of the city or state. For any violation of this section, the violator may be punished as prescribed by this Code and be excluded from the use of any golf course controlled by the board.
+
+(c) It shall be unlawful for any person to sell or offer for sale golf balls, clubs or any articles whatever for use in playing golf on any municipal golf course or within five hundred (500) feet of the boundary lines of any golf course, without the written consent of the board of parks and recreation or without an annual or seasonal permit therefor.
+
+(Code 1975, § 22-19)
