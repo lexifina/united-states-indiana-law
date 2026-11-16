@@ -1,0 +1,4 @@
+# Sec. 341-201. - Disclaimer of city liability.
+
+Notice is hereby given to all persons who, at any time, own or operate any kind of boat upon Lake Indy or at any other place within the jurisdiction of the city that all boats using any such waterway shall be used and operated solely at the risk of the owner, operator or the persons therein, and that neither the city nor its board of parks and recreation or any other board or city official assumes any responsibility or liability therefor. The city also hereby gives notice to all persons who may use any such waterway that the city and its various boards and officials do not represent that any portion of any waterway has sufficient depth and is otherwise safe for boating or bathing purposes, or that it is free and clear of obstructions upon or beneath the surface thereof.
+(Code 1975, § 7-45)
