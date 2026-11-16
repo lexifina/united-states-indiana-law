@@ -1,0 +1,5 @@
+# Sec. 441-321. - Applicability of state laws; amendments by the city-county council.
+
+The state traffic laws regulating the speed of motor vehicles shall be applicable upon all streets and places within the city, except as the city-county council, by this Code or by any other ordinance, and as at any time authorized by statute, may declare and determine, upon the basis of engineering and traffic surveys and investigations, as directed and recommended by the board of public works, that certain speed regulations, either more restricted or greater than the speeds specified generally by statute for a certain area, shall be applicable upon specified streets or places, or portions thereof; in which event, upon the passage of an ordinance thereon, it shall be prima facie unlawful for any person to drive a motor vehicle at a speed in excess of any speed so declared and fixed for such locations, when signs are in place at all necessary locations giving notice thereof.
+
+(Code 1975, § 29-134; G.O. 15, 2001, § 25)
