@@ -1,0 +1,7 @@
+# Sec. 441-213. - Establishment of no-passing zones and special speed limits in congested areas.
+
+(a) The board of public works shall be authorized to investigate those portions of any streets within the city in the proximity of schools, churches, auditoriums, civic centers, kindergartens, theaters and any other places where a large number of people gather, and if the board shall determine that within any part of any such street large numbers of pedestrians walk on or across the street and are exposed to a serious traffic hazard by any vehicle passing or overtaking another vehicle moving in the same direction within the area, the board, by order, or the police in any temporary emergency, may declare and establish a no-passing zone within that part of such street and also may post and enforce a special speed limit at such places.
+
+(b) It shall be unlawful for the operator of any vehicle to pass or overtake any other vehicle moving in the same direction within any area declared and established as a no-passing zone by the board of public works or the police, as provided in subsection (a) of this section, or to exceed the speed limit so fixed, if the zone is indicated by appropriate signs or marks on the roadway indicating the beginning and end of the zone and any such speed limit and signs and markings are in place and clearly visible to an ordinarily observant person; or if so directed by a police officer in any temporary emergency.
+
+(Code 1975, § 29-26; G.O. 15, 2001, § 22)
