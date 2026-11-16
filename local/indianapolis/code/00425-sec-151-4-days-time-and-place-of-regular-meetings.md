@@ -1,0 +1,7 @@
+# Sec. 151-4. - Days, time and place of regular meetings.
+
+Regular meetings shall be held at least once each month on such dates and at such times as the council shall establish by resolution adopted at least forty-five (45) days prior to such meeting. If no such dates are so established, the regular meeting shall be held on the first Monday of each month at 7:00 p.m. prevailing local time, in the council chamber, on the second floor of the city-county building in Indianapolis. In the event that the date of the regular meeting is on a holiday observed by state law or local ordinance for employees of the consolidated city, the regular meeting shall be held on the next succeeding day that is not such a holiday nor a Saturday, or Sunday, unless the council, by a majority vote at a prior meeting, shall cancel the meeting or postpone it to another date. The time or place of any regular meeting may be changed by majority vote at a prior regular meeting.
+
+In addition, in the event of severe weather or other emergency making it unsafe or impractical for councilors, staff, and the public to travel to or from a regular meeting, the meeting may be cancelled by a majority vote of the president, majority leader and minority leader of the council. This vote shall be documented by e-mail, text, or facsimile, and conference calls may be used for initial discussions.
+
+(G.O. 68, 1988, § 6; G.O. 3, 2014, § 1; G.O. 55, 2023, § 1)
