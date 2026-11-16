@@ -1,0 +1,5 @@
+# Sec. 151-48. - Permission for member to leave before adjournment.
+
+After a meeting of a council shall have been called to order, a member thereof shall remain in attendance until adjournment unless excused by the presiding officer. If the presiding officer refuses to grant an excuse, the member seeking to be excused shall have the right to appeal to a vote of the council upon the request to be excused, and the affirmative vote of a majority of the members present shall be sufficient to excuse such member from further attendance at that meeting of the council. The question upon excusing a member, notwithstanding the refusal of the presiding officer to do so, shall be a question of privilege and shall be immediately put to vote by the presiding officer, taking precedence over all other questions and motions that may be before the council at that time. When any member shall be excused in accordance with the provisions of this rule, the clerk shall note in the journal that the leave was granted, showing whether leave was granted by the presiding officer or by vote of the council.
+
+(G.O. 68, 1988, § 6; G.O. 144, 1993, § 1)
