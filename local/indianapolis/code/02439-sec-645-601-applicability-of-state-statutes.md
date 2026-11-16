@@ -1,0 +1,5 @@
+# Sec. 645-601. - Applicability of state statutes.
+
+Whenever any of the matters relating to improvements, under private contract, of sidewalks, driveways or curbs, or the connection of private premises with public sewers and public utility service lines, and the control thereof by the department of business and neighborhood services or by any other board are covered and controlled in all respects by any state statute, all such work so controlled shall conform to and all proceedings shall be governed thereby, but may also be supplemented by this Code. However, if and whenever any such statutes are repealed or amended so as not to cover all such matters or part thereof, then the provisions applicable to the matters set out in this chapter or other city ordinance shall be thereupon revived and again become effective in all or any of such matters, whether or not such statutory provisions, as herein incorporated by reference thereto, continue in effect for that purpose.
+
+(Code 1975, § 28-2; G.O. 15, 2001, § 117; G.O. 3, 2002, § 38; G.O. 63, 2009, § 79; G.O. 41, 2016, § 2)
