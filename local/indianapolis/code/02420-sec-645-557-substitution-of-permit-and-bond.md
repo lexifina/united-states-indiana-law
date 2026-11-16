@@ -1,0 +1,5 @@
+# Sec. 645-557. - Substitution of permit and bond.
+
+Whenever any person holding a contract and permit issued pursuant to this division, which permit has been issued under the terms of any resolution of the board of public works previously in force, the conditions of which have been and are now being fully complied with, shall apply for a new permit under this division and shall desire to have the permit or contract previously entered into canceled, the division of construction and business services of the department of business and neighborhood services, upon issuing a new permit and approving a new bond, may cancel the old permit and bond as to any liability thereunder arising after the date of the issuance of the new permit and bond, but the prior contract and permit, and the bond given therewith, shall all remain in full force and effect as to all rights, obligations and liabilities accruing thereunder, including all amounts due the city for fees or anything else under the permit and bond up to the time of such cancellation.
+
+(Code 1975, § 28-237; G.O. 15, 2001, § 115; G.O. 3, 2002, § 34; G.O. 63, 2009, § 77; G.O. 41, 2016, § 2)
