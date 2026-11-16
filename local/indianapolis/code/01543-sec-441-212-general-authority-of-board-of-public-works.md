@@ -1,0 +1,13 @@
+# Sec. 441-212. - General authority of board of public works.
+
+(a) The board of public works is empowered to adopt and enforce rules and regulations supplementing this chapter and Code, which are reasonably necessary to make effective the provisions thereof and to supply further details, not inconsistent therewith, in the administration and enforcement of this chapter, and to serve the public convenience and meet emergencies that may arise in traffic conditions requiring various changes therein.
+
+(b) The board of public works may enter, issue and enforce temporary orders and regulations to cover any such emergencies or special conditions, as and whenever they may arise.
+
+(c) In determining the ministerial details and the most efficient methods of regulating traffic conditions upon the various streets of the city pursuant to all or any provisions of this chapter, whereby the public convenience, safety and welfare will be best served, the board of public works is authorized to cause the director of public works and police to make continuing and careful traffic counts and surveys and to study and apply recognized engineering tests and standards used in similar cities and under similar conditions, to all such local traffic conditions and locations. Based thereon and guided thereby and to avoid constant action thereupon by the adoption of ordinances, the board of public works is hereby further empowered to issue orders from time to time, such as it finds to be justified or necessary in any instances, based on traffic conditions. The board of public works may determine and specify the intersections or places where all turns, any left or right turns from any street, or stops at certain streets, as herein either generally or specifically prescribed, may be altered, abolished or established, so as better to serve such varying traffic needs and conditions, or other details of traffic regulations may be similarly controlled by the board of public works to meet changing and varying conditions and to apply thereto the aforesaid surveys and tests of actual experience.
+
+(d) Any changes or action pursuant to this section upon and affecting any streets, and any rules and regulations adopted or orders issued by the board of public works, shall become fully binding and effective upon all persons from and after the time the board posts, on any streets so affected in the manner and at the places thereon as prescribed by statute, appropriate signs giving notice thereof.
+
+(Code 1975, § 29-25; G.O. 15, 2001, § 22)
+
+Cross reference— Board of asset management and public works, ch. 272.
