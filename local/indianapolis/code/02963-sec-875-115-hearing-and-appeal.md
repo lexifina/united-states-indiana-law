@@ -1,0 +1,12 @@
+# Sec. 875-115. - Hearing and appeal.
+
+(a) The date and place for a revocation or suspension hearing shall be fixed by the board. At least ten (10) days before such date a written copy of the charges, prepared by the consolidated city, and notice of the time and place of the hearing thereon shall be served upon the listed contractor, either by hand delivery to the charged listed person or to the partner of a charged listed partnership or officer of a charged listed corporation, or by certified mail with return receipt addressed to the listed contractor at its main place of business as shown by the listed contractor’s application for listing. The ten (10) or more days shall run from the date such notice is mailed as shown by the postmark thereon.
+
+(b) The listed contractor may appear in person or by counsel, produce evidence (including testimonial and documentary evidence), make argument and cross-examine witnesses at such hearing. The consolidated city shall have the same right. The board may cause or allow any other relevant evidence to be introduced. On the basis of the evidence presented at the hearing, the board shall make findings and enter an order in accordance with such findings, which shall not become effective until ten (10) days after notice and a copy thereof has been served upon the listed contractor, in the same manner required for notice of the hearing.
+
+(c) On or before ten (10) days after service of such order, the listed contractor may appeal therefrom to the deputy director of the department of business and neighborhood services, division of construction and business services, by serving a notice of
+appeal upon the deputy director either in person or by filing it at his or her office, with a copy thereof delivered to the board at the office of the license administrator, who shall deliver such copy to the board. Unless such appeal is so taken, the order of the board shall be final.
+
+(d) If so appealed, the order of the board shall be stayed until the appeal is heard and determined by the deputy director, under the procedure prescribed by statute for hearings on the suspension or revocation of licenses. The deputy director shall thereupon render such decision as he or she finds justified and sustained by the evidence, either affirming, reversing or modifying the terms of the order of the board. The deputy director’s order shall be final and conclusive and be binding upon both the listed contractor and the board.
+
+(G.O. 95, 1994, § 1; G.O. 3, 2002, § 52; G.O. 63, 2009, § 118; G.O. 41, 2016, § 2)
