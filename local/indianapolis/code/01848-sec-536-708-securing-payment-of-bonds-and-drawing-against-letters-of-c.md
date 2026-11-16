@@ -1,0 +1,25 @@
+# Sec. 536-708. - Securing payment of bonds and drawing against letters of credit.
+
+(a) Recovery of funds upon a surety bond obligation or letter of credit may be made by asserting a claim against the surety or financial institution or by initiating an action in a court of competent jurisdiction.
+
+(1) A claim may be asserted by providing written notice of the claim to the surety or financial institution. The written notice must be provided within one (1) year of the date when the work occurred which gave rise to the claim or, in the instance when a fee is not paid, one (1) year from the date when the fee was first due and owing.
+
+(2) Court actions may be initiated as follows:
+
+a. The corporation counsel of the Consolidated City of Indianapolis may initiate an action in a court of competent jurisdiction to recover funds upon a bond obligation or a letter of credit:
+
+1. To declare a forfeiture on the bond or letter of credit in an amount to be determined by the court up to ten thousand dollars ($10,000.00) whenever any listing or license issued pursuant to this chapter or Chapter 875 is suspended or revoked; or
+
+2. To indemnify the Consolidated City of Indianapolis against any loss, damage or expense for damages to property of the city caused by an action of the contractor, his agents, employees, principals, subcontractors, materialmen or suppliers in violation of requirements of state statute, city regulation or this Revised Code, which requirements must be met to properly carry out construction, a land alteration (as defined in section 561-109 of this Code), sewer work (as defined in section 671-1 of this Code) or driveway work (as defined in section 645-421 of this Code) while engaged in any construction, land alteration, sewer work or driveway work; or excavation work as defined in section 645-431 of this Code;
+
+3. To secure payment of any fees owed to the Consolidated City of Indianapolis pursuant to this chapter, Chapter 875, Chapter 561 of this Code, section 671-22 of this Code or sections 645-421 through 645-443 of this Code which have become delinquent, after reasonable notice has been given to the contractor of the delinquency.
+
+b. A person, partnership or corporation which holds a property interest in the real estate on which construction, a land alteration, sewer work, driveway work or excavation work has occurred may initiate an action in a court of competent jurisdiction against the bond or letter of credit for losses arising out of and expenses necessary to correct violations of requirements of state statute, city regulation or this Revised Code which must be met to properly carry out construction, a land alteration, sewer work or driveway work, caused by any action of the contractor, his agents, employees, principals, subcontractors, materialmen or suppliers, after written notice of the Code deficiency has been given to the contractor and after the contractor is given a reasonable opportunity to correct performance. If such a person, partnership or corporation prevails in any action brought under this section, he may also recover, as part of the judgement, court costs and attorneys’ fees based on actual time expended determined by the court to have been reasonably incurred by the plaintiff in connection with the commencement and prosecution of such action, unless the court in its discretion shall determine that an award of court costs and attorneys’ fees would be inappropriate.
+
+(b) A surety shall have no obligation to pay on a bond and a financial institution shall have no obligation to disburse from a letter of credit for losses or expenses arising out of negligent conduct or improper workmanship unless such conduct or workmanship violates requirements of state statute, city regulation or this Revised Code, which requirements must be met to properly carry out construction, a land alteration, sewer work, driveway work or excavation.
+
+(c) A surety shall have no obligation to pay on a bond and a financial institution shall have no obligation to disburse from a letter of credit unless either written notice of the claim is given to the surety or financial institution or a court action has been initiated within one (1) year of the date when the work occurred that gave rise to the claim or in the instance when a fee is not paid, one (1) year from the date when the fee was first due and owing. This paragraph shall not be construed to limit the time allowed by state law for the filing of court actions.
+
+(d) If payment is made on a bond or if a letter of credit is drawn against, such bond or letter of credit shall be deemed to not meet the requirements of sections 875-109, 875-216, 875-315 or 875-415. In order to meet the requirements of sections 875-109, 875-216, 875-315 or 875-415, the person, partnership or corporation shall secure a new bond or letter of credit or replenish the bond or letter of credit so that it reflects an obligation in the full amount required for listing or licensure by sections 875-109, 875-216, 875-315 or 875-415.
+
+(G.O. 160, 1994, § 1; G.O. 132, 1995, § 14; G.O. 1, 2002, § 1)
