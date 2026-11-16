@@ -1,0 +1,7 @@
+# Sec. 875-203. - Board of electrical examiners.
+
+A board of electrical examiners (hereinafter in this article referred to as the “board”) shall consist of eight (8) members and shall be responsible for carrying out the provisions of this article relative to licensure of electrical contractors. The license administrator as assigned by the deputy director of the division of construction and business services shall be a nonvoting member of the board, ex officio. The seven (7) voting members of the board shall be appointed by the mayor for two-year terms in such manner that three (3) terms expire on January first of one year and four (4) terms expire on January first of the next year. Five (5) of the seven (7) members appointed by the mayor shall be persons to whom a license has been issued in accordance with this article, and the two (2) remaining appointed members shall be persons (not licensed under this article) representing the public at large. Each of the appointed members shall be a resident of the consolidated city. Members shall not receive compensation for serving on the board. Those members appointed by the mayor shall serve at his or her pleasure and shall hold no other elective or appointive office in the consolidated city.
+
+(G.O. 95, 1994, § 1; G.O. 132, 1995, § 17; G.O. 8, 2005, § 7; G.O. 63, 2009, § 119; G.O. 41, 2016, § 2)
+
+Cross reference— County officials, boards and commissions, ch. 281.
