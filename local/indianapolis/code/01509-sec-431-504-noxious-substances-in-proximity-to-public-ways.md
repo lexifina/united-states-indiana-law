@@ -1,0 +1,5 @@
+# Sec. 431-504. - Noxious substances in proximity to public ways.
+
+It shall be unlawful for any person to place, or cause to be placed or stored, any manure or fertilizer in or upon any premises or open alley or space adjoining or near any street, sidewalk or alley, without confining it in a manner so as to prevent the same from falling into or upon or being scattered or thrown into or upon such street, sidewalk or alley. Every person keeping or harboring any horse, mule, cow, fowl or animal of any kind whatever shall keep or cause to be kept all manure or offal which shall accumulate from such animal securely and closely confined to or buried upon his premises and in such a manner as will prevent it from being scattered from such place of deposit into or upon any street, sidewalk, alley or gutter of the city. Such manure or offal shall be covered so as to prevent and eliminate the accumulation of flies and insects and offensive odors therefrom, and shall be removed regularly, or buried or used so as to prevent any undue accumulation thereof.
+
+(Code 1975, § 28-24)
