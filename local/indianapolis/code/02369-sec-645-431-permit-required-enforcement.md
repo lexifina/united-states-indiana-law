@@ -1,0 +1,7 @@
+# Sec. 645-431. - Permit required; enforcement.
+
+(a) Before any person, pursuant to a private contract therefor and for the benefit and use of his or her abutting real estate, shall make any cuts into the pavement or in any other portion of any improved street, sidewalk, curb or public place to excavate therein or to excavate in and beneath the surface of any unimproved street for the construction, reconstruction, alteration or repair of any driveway, sewer or sidewalk, or for the installation or repair of connections of private sewers, drains or public utility service lines located upon and serving his or her abutting real estate with any public sewer or public utility service lines located in the public way or place pursuant to any provisions of this Code, he or she shall first obtain a permit therefor as provided in this division.
+
+(b) A violation of this section is subject to the enforcement procedures and penalties provided in section 103-3 of this Code; provided, however, the fine imposed for such violation shall not be less than one hundred dollars ($100.00), and each day that an offense continues shall constitute a separate violation. The controller shall cause any fines collected under this section to be deposited into an account for the use and benefit of the division of construction and business services of the department of business and neighborhood services.
+
+(Code 1975, § 28-163; G.O. 168, 1999, § 20; G.O. 15, 2001, § 106; G.O. 3, 2002, § 25; G.O. 63, 2009, § 70; G.O. 41, 2016, § 2)
