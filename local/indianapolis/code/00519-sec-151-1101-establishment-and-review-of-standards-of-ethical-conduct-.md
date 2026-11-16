@@ -1,0 +1,5 @@
+# Sec. 151-1101. - Establishment and review of standards of ethical conduct for councilors.
+
+Prior to March 31 of each year, the members of the ethics committee shall individually review the standards of ethical conduct for councilors and may devise and propose any amendments for the ethics committee to review. Any amendments proposed by committee members shall be submitted to the chair of the ethics committee. No later than thirty (30) days after submission of any proposed changes, the chair shall schedule a meeting of the ethics committee to review proposed changes to the standards of ethical conduct for councilors. If no committee member deems necessary any changes or amendments to the current standards of ethical conduct, the ethics committee shall not meet. On an annual basis, the chair of the ethics committee must confirm to the clerk that all members of the ethics committee have reviewed and consented to the establishment and review of standards for ethical conduct for councilors.
+
+(G.O. 55, 2008, § 2; G.O. 102, 2009, § 2; G.O. 42, 2016, § 2; G.O. 47, 2019, § 1; G.O. 55, 2023, § 1)
