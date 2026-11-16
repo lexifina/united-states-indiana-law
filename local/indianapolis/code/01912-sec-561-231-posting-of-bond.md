@@ -1,0 +1,7 @@
+# Sec. 561-231. - Posting of bond.
+
+(a) The administrator as assigned by the deputy director of the division of construction and business services may, as a prerequisite to the issuance of a drainage permit, require the posting of a performance bond from a company licensed by the State of Indiana to provide such surety, upon which the principal may be the owner of the affected land, the developer, or any other party or parties the administrator believes necessary. Such bond shall name the City of Indianapolis and County of Marion as parties who can enforce the obligations thereunder and shall be in an amount established by the administrator as adequate to provide surety for the satisfactory completion of the improvements required by the drainage permit. In the instance of platting, such bond may be a part of the total bonding required by the plats committee of the metropolitan development commission.
+
+(b) In instances where the administrator as assigned by the deputy director of the division has required a performance bond pursuant to this section, the administrator may, as an alternative to the posting of such bond, accept other appropriate security, such as a properly conditioned irrevocable letter of credit, that meets the same objectives as the performance bond described in this section, subject to approval of any other department or agency whose interests are protected by the same bonding requirement.
+
+(Code 1975, § 10½-40; G.O. 3, 2002, § 11; G.O. 63, 2009, § 41; G.O. 41, 2016, § 2; G.O. 16, 2022, § 17)
