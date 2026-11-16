@@ -1,0 +1,5 @@
+# Sec. 951-310. - Retention of acquired property.
+
+All regulated flea market items received by a flea market merchant under this article shall be held intact by the flea market merchant for ten (10) business days after the flea market merchant has submitted the record as required under sections 951-308 and 951-309. Whenever any flea market merchant receives written notice, either from the police department or from an individual, that someone is maintaining a claim of right to possession of the regulated flea market item adverse to the merchant, the merchant shall keep the article in his possession or turn it over to the local law enforcement agency if so required by the local law enforcement agency. Once notice of an adverse claim to the article has been given under this section, the article shall be held for twenty (20) days, during which legal proceedings may be commenced to determine who is entitled to the property. If the matter is not settled or legal proceedings have not been commenced within twenty (20) days, the property shall be returned to the flea market merchant by the local law enforcement agency if held by them.
+
+(G.O. 45, 2012, § 1)
