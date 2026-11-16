@@ -1,0 +1,11 @@
+# Sec. 645-442. - Restoration of pavement.
+
+(a) Whenever any portion of a public way is excavated by any person authorized to do so, the person so doing any such work shall also restore such place to its former condition, whenever so required by the city, acting under the directions and orders of the division of construction and business services of the department of business and neighborhood services.
+
+(b) When so ordered, a permittee under this division shall remove any portion of the pavement or other surface to the extent necessary, and the ground or materials used for relaying the base of the torn-up pavement or surface of the street shall be thoroughly wet rolled and tamped, and otherwise prepared so that the new pavement or surface may be laid and maintained thereon uniformly and in as good condition as it was before being torn up. All such work shall be done according to the city’s standard specifications therefor, or according to such added specifications as the division of construction and business services may require.
+
+(c) When any pavement or surface of any street is cut, torn up, disturbed or excavated in any manner, the person doing so shall restore such pavement or surface as soon as possible, if ordered to do the work, to at least its former condition and in accordance with the provisions of this article and the city’s general specifications therefor, and subject to the orders and approval of the division of construction and business services.
+
+(d) In all cases subject to this section, the city may elect to do all or any part of such work by its own forces or by other persons, and charge the cost therefor to the person to whom an excavation permit was issued pursuant to this division, who shall pay such costs upon demand by the city. The city, by the division of construction and business services of the department of business and neighborhood services, shall notify each such person of its election in respect to the work it proposes to do, or the city may so elect by a general order of the board of public works, applicable to all such instances until its further order thereon.
+
+(Code 1975, § 28-174; G.O. 15, 2001, § 107; G.O. 3, 2002, § 27; G.O. 63, 2009, § 71; G.O. 41, 2016, § 2)
