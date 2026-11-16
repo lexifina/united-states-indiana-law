@@ -1,0 +1,5 @@
+# Sec. 536-304. - Filing a certificate of completion and compliance for work done under a private provider permit.
+
+Within fourteen (14) days after the completion of construction for which a private provider building permit has been issued pursuant to the provisions of this chapter and prior to the occupancy or use of the structure, the obtainer of the private provider permit or an employee of the obtainer authorized to act for the obtainer, shall execute and file a certificate of completion for work done under the permit with the division of construction and business services. Such certificate shall be in the form prescribed by the division of construction and business services and shall be filed to accompany the private provider’s inspection report when private provider services are utilized in accordance with IC 36-7-2.5. In instances where a private provider permit may require building inspections performed by city staff or a designee, a certificate of completion is required.
+
+(G.O. 40, 2025, § 12)
