@@ -1,0 +1,5 @@
+# Sec. 581-303. - Meetings; vote required for board action.
+
+The board shall hold regular meetings every two (2) months on a day agreed upon by the board. The board shall hold special meetings as may be called by two-thirds (5%) of the membership. Seven (7) members of the board shall constitute a quorum at any meeting. A majority vote of those in attendance shall be necessary for action, except in the case of a determination after hearing provided in section 581-414 of this chapter, when a majority of the members of the board not disqualified from participation in such determination shall be required. In the event of an appeal to the board as provided under 581-414 of this chapter, the chairperson of the board shall not be allowed to vote, except in case of a tie, when the chairperson of the board may cast the deciding vote. The administrator shall not be allowed to vote in an appeal to the board provided under § 581-414 of this chapter. As to all other matters, the administrator shall not be allowed to vote, except in case of a tie, when the administrator may cast the deciding vote.
+
+(G.O. 111, 2005, § 1)
