@@ -1,0 +1,5 @@
+# Sec. 285-311. - Use of public records.
+
+Any individual, corporation, limited liability company, partnership or unincorporated association who receives public information on a disc or tape under IC 5-14-3-3(d) may not use the information for commercial purposes, including to sell, advertise, or solicit the purchase of merchandise, goods, or services, or sell, loan, give away, or otherwise deliver the information obtained by the request to any other individual, corporation, limited liability company, partnership or unincorporated association for these purposes; provided, however, such information may be used in connection with the preparation or publication of news, for nonprofit activities, or for academic research. An individual, corporation, limited liability company, partnership or unincorporated association who uses information in a manner contrary to this provision may be prohibited from obtaining a copy or any further data under IC 5-14-3-3(d).
+
+(G.O. 69, 1996, § 1; G.O. 136, 1998, § 1)
