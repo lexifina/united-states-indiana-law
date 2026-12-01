@@ -1,12 +1,12 @@
 {
   "corpus": "us/indiana/statutes",
   "code": "IN",
-  "name": "Indiana Code",
-  "label": "Indiana statutes",
+  "name": "Indiana law: the constitution, the code, session laws, the administrative code, court rules and city codes",
+  "label": "Indiana law",
   "language": "en",
-  "history_from": "2017",
-  "record_to": "2026-10-01",
-  "record_note": "Every title of the Indiana Code from the 2017 edition to the 2026 edition, from the Indiana General Assembly's yearly title PDFs; built 2026-10-28.",
+  "history_from": "1851-11-01",
+  "record_to": "2026-11-16",
+  "record_note": "Every title of the Indiana Code from the 2017 edition to the 2026 edition, from the Indiana General Assembly's yearly title PDFs; built 2026-10-28. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-indiana-constitution-law, lexifina/united-states-indiana-regulations-law, lexifina/united-states-indiana-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-indiana-law-pre-2026-12. 4,504 versions are secondary copies (official source blocked or without a free copy), each labelled.",
   "in_force_trailer": "In-force",
   "baseline_trailer": "Consolidated",
   "has_future_branch": false,
@@ -20,5 +20,9 @@
       "decided_here": false
     }
   },
-  "tool": "tools/in_.py"
+  "tool": "tools/in_.py",
+  "path": "united-states/indiana/statutes",
+  "coverage": "11,838 dated versions of 98,608 files from 1851-11-01 to 2026-11-16: constitution 18 files; code 88,915 files; session laws 1,056 files, 2017-2025; administrative code 355 files; court rules 735 files; city codes (1 city) 7,529 files",
+  "history": "in-force",
+  "checked_on": "2026-12-01"
 }
