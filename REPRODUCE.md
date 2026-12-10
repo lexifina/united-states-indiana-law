@@ -61,5 +61,5 @@ The only group names Googlebot, Bingbot and Slurp. (on the day of the build it r
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-Every word comes from the Indiana General Assembly's PDFs; every date from the code's own notes or the edition year;
-every act citation from the sections' source notes. The work has not been reviewed line by line by a lawyer.
+Every word comes from the Indiana General Assembly's PDFs; every date from the code's own notes or the edition year; every act citation from
+the sections' source notes. The work has not been reviewed line by line by a lawyer.
