@@ -70,7 +70,7 @@ Commits are dated at noon UTC.
 
 From the yearly title PDFs at `https://iga.in.gov/ic/<year>/Title_<n>.pdf`, read with PyMuPDF. The build script is in
 [`build/`](build/) with the checksums of every PDF it read; it makes no network requests when it writes the history, and
-the same PDFs give the same commits. [CHANGES.md](CHANGES.md) records how the history changes.
+the same PDFs give the same commits.
 
 Lexifina keeps the US Code ([lexifina/united-states-law](https://github.com/lexifina/united-states-law)) and other
 states' laws in the same form, as part of [lexifina/global-law](https://github.com/lexifina/global-law).
